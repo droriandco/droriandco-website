@@ -1,0 +1,26 @@
+# droriandco.com
+
+Public "coming soon" site for Drori&Co.
+
+## Stack
+- Static HTML, no framework. Hosted on Vercel (project `droriandco`, team `drori-co`).
+- Every push to `main` deploys to production automatically: www.droriandco.com.
+- `build.mjs` runs on Vercel at build time. It copies the site into `public/` and injects the Vercel Web Analytics script path in place of the `__VA_SRC__` placeholder. Do not hard-code that path.
+
+## Files
+| File | Purpose |
+|---|---|
+| `index.html` | Home page and "Stay informed" signup form |
+| `privacy.html` | Privacy Notice (served at `/privacy`) |
+| `build.mjs` | Build step (see above) |
+| `vercel.json` | Build settings and security headers (includes `noindex`) |
+| `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Icons |
+| `robots.txt` | Blocks indexing while pre-launch |
+
+## Ground rules
+- Brand: monochrome only (#111 / #F4F3F0). No colour accents, gradients or glow.
+- Copy must not imply the company is operating, taking clients, or selling services. No pricing, intake or contact-for-services forms.
+- The signup form posts to a Google Apps Script relay; changing the form fields requires changing that script too.
+- Do not commit secrets, API keys or personal data. This repository is public.
+- Keep pages accessible (WCAG 2.1 AA): labels, contrast, keyboard focus.
+- Any change to what data is collected must be reflected in `privacy.html`.
