@@ -16,9 +16,10 @@ Public "coming soon" site for Drori&Co.
 | `main.js` | Signup form logic and analytics queue (home page) |
 | `privacy.js` | Builds the contact email link (privacy page) |
 | `security.txt` | Copied to `/.well-known/security.txt` at build time (RFC 9116). Renew `Expires` before 2027-11-30 |
-| `vercel.json` | Build settings and security headers (CSP, Permissions-Policy, `noindex`) |
+| `vercel.json` | Build settings and security headers (CSP, Permissions-Policy) |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Icons |
-| `robots.txt` | Blocks indexing while pre-launch |
+| `robots.txt` | Allows indexing; points to `sitemap.xml` |
+| `sitemap.xml` | Page list for search engines. Update `lastmod` when a page changes |
 
 ## Ground rules
 - Brand: monochrome only (#111 / #F4F3F0). No colour accents, gradients or glow.

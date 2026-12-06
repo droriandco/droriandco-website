@@ -22,7 +22,7 @@ console.log('analytics scriptSrc:', src);
 for (const f of ['index.html', 'privacy.html']) {
   writeFileSync(`${out}/${f}`, readFileSync(f, 'utf8').replaceAll('__VA_SRC__', src));
 }
-for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'robots.txt', 'main.js', 'privacy.js']) {
+for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'robots.txt', 'sitemap.xml', 'main.js', 'privacy.js']) {
   copyFileSync(f, `${out}/${f}`);
 }
 mkdirSync(`${out}/.well-known`, { recursive: true });
