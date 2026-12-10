@@ -7,7 +7,6 @@ mkdirSync(out, { recursive: true });
 
 let src = '/_vercel/insights/script.js';
 const raw = process.env.VERCEL_OBSERVABILITY_CLIENT_CONFIG;
-console.log('analytics-related env vars:', Object.keys(process.env).filter(k => /ANALYTIC|INSIGHT|OBSERV/i.test(k)));
 if (raw) {
   try {
     const cfg = JSON.parse(raw);
@@ -17,12 +16,11 @@ if (raw) {
     }
   } catch (e) { console.log('could not parse client config'); }
 }
-console.log('analytics scriptSrc:', src);
 
-for (const f of ['index.html', 'privacy.html']) {
+for (const f of ['index.html', 'privacy.html', '404.html']) {
   writeFileSync(`${out}/${f}`, readFileSync(f, 'utf8').replaceAll('__VA_SRC__', src));
 }
-for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'robots.txt', 'sitemap.xml', 'main.js', 'privacy.js']) {
+for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'robots.txt', 'sitemap.xml', 'main.js', 'privacy.js', 'logo.svg', 'og-image.png']) {
   copyFileSync(f, `${out}/${f}`);
 }
 mkdirSync(`${out}/.well-known`, { recursive: true });
