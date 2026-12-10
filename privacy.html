@@ -16,24 +16,26 @@
   body { background:var(--paper); color:var(--ink); font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif; -webkit-font-smoothing:antialiased; line-height:1.6; }
   header { padding:28px 32px; }
   header a { display:inline-block; width:132px; color:var(--ink); }
+  header img { width:100%; height:auto; display:block; }
   header a:focus-visible, main a:focus-visible, footer a:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
   main { max-width:680px; margin:0 auto; padding:24px 24px 72px; }
   h1 { font-size:28px; letter-spacing:-.01em; margin-bottom:6px; }
-  .eff { color:var(--muted); font-size:14px; margin-bottom:36px; }
-  h2 { font-size:13px; letter-spacing:.16em; text-transform:uppercase; margin:34px 0 10px; }
+  .eff { color:var(--muted); font-size:13px; margin-bottom:36px; }
+  h2 { font-size:13px; letter-spacing:.14em; text-transform:uppercase; margin:34px 0 10px; }
   p, li { font-size:16px; }
   ul { padding-left:20px; }
   li + li { margin-top:6px; }
   ul + p { margin-top:12px; }
-  a { color:inherit; }
+  a { color:inherit; text-underline-offset:3px; }
   footer { display:flex; justify-content:space-between; gap:16px; padding:24px 32px; font-size:12px; letter-spacing:.04em; color:var(--muted); }
+  footer a { text-decoration:none; }
   @media (max-width:480px) { footer { flex-direction:column; align-items:center; } header { padding:22px 20px; } }
 </style>
 <script src="/privacy.js" defer></script>
 <script defer src="__VA_SRC__"></script>
 </head>
 <body>
-<header><a href="/" aria-label="Drori&amp;Co. home"><img src="/logo.svg" alt="" width="132" height="23" style="width:100%;height:auto;display:block"></a></header>
+<header><a href="/" aria-label="Drori&amp;Co. home"><img src="/logo.svg" alt="" width="132" height="23"></a></header>
 <main>
   <h1>Privacy Notice</h1>
   <p class="eff">Effective December 10, 2026</p>
@@ -42,22 +44,22 @@
 
   <h2>Information we collect</h2>
   <ul>
-    <li><strong>Email address.</strong> Only if you choose to submit it through the &ldquo;Stay informed&rdquo; form.</li>
+    <li><strong>Email address.</strong> Only if you choose to submit it through the &ldquo;Get one email when we open&rdquo; form.</li>
     <li><strong>Technical data.</strong> Our hosting provider automatically processes standard request data, such as IP address, browser type and the time of the request, to deliver and secure the Site and to produce the aggregated traffic statistics described below.</li>
   </ul>
   <p>We use Vercel Web Analytics to understand overall traffic, such as pages viewed, referring websites, country, and device and browser type. It does not use cookies, does not store personal information, and reports only aggregated statistics. The Site does not use advertising or cross-site tracking.</p>
 
   <h2>How we use it</h2>
-  <p>We use your email address only to send you updates about the launch of Drori&amp;Co. We do not use it for any other purpose.</p>
+  <p>We use your email address only to send you one email when Drori&amp;Co. opens. We do not use it for any other purpose.</p>
 
   <h2>Sharing</h2>
-  <p>We do not sell, rent or share your personal information with third parties for their own purposes. We rely on service providers to operate the Site and our email: Vercel for hosting, Google Workspace for email, and Google Apps Script, which receives the email address you submit through the &ldquo;Stay informed&rdquo; form. We may disclose information if required by law.</p>
+  <p>We do not sell, rent or share your personal information with third parties for their own purposes. We use service providers to run the Site and our email: Vercel hosts the Site, Google Workspace runs our email, and Google Apps Script receives the email address you submit through the &ldquo;Get one email when we open&rdquo; form. We may disclose information if required by law.</p>
 
   <h2>Retention</h2>
   <p>We keep your email address until you ask us to remove it or until it is no longer needed for the purpose above.</p>
 
   <h2>Your choices</h2>
-  <p>You may ask us at any time to access, correct or delete your email address, or to stop sending you updates, by writing to <a class="em" data-u="privacy" data-d="droriandco.com">privacy [at] droriandco.com</a>. Every update we send will also include a way to opt out.</p>
+  <p>You may ask us at any time to access, correct or delete your email address by writing to <a class="em" data-u="privacy" data-d="droriandco.com">privacy [at] droriandco.com</a>. The launch email will also include a way to have your address removed.</p>
 
   <h2>Do Not Track</h2>
   <p>Because the Site does not track visitors over time or across third-party websites, it does not change its behavior in response to browser &ldquo;Do Not Track&rdquo; signals.</p>
@@ -76,7 +78,7 @@
 </main>
 <footer>
   <span>&copy; 2026 Drori&amp;Co.</span>
-  <span><a href="/" style="text-decoration:none">droriandco.com</a></span>
+  <span><a href="/">Home</a></span>
 </footer>
 </body>
 </html>

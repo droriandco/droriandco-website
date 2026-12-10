@@ -16,11 +16,12 @@
   body { background:var(--paper); color:var(--ink); font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif; -webkit-font-smoothing:antialiased; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; min-height:100dvh; padding:48px 24px; text-align:center; }
   .logo { display:block; width:min(280px,60vw); color:var(--ink); }
   .logo img { width:100%; height:auto; display:block; }
-  .rule { width:40px; height:1px; background:var(--ink); margin:36px auto 20px; opacity:.85; }
-  h1 { font-size:13px; font-weight:normal; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); }
+  .rule { width:40px; height:1px; background:var(--ink); margin:44px auto 22px; opacity:.85; }
+  h1 { font-size:13px; font-weight:normal; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
   p { margin-top:16px; font-size:16px; }
-  a { color:inherit; }
+  a { color:inherit; text-underline-offset:3px; }
   a:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
+  @media (max-width:480px) { .rule { margin:36px auto 18px; } }
 </style>
 <script defer src="__VA_SRC__"></script>
 </head>
