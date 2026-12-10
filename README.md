@@ -10,15 +10,19 @@ Public "coming soon" site for Drori&Co.
 ## Files
 | File | Purpose |
 |---|---|
-| `index.html` | Home page and "Stay informed" signup form |
+| `index.html` | Home page and "Get one email when we open" signup form |
 | `privacy.html` | Privacy Notice (served at `/privacy`) |
+| `404.html` | Branded "page not found" page (Vercel serves it for unknown paths) |
 | `build.mjs` | Build step (see above) |
 | `main.js` | Signup form logic and analytics queue (home page) |
 | `privacy.js` | Builds the contact email link (privacy page) |
 | `security.txt` | Copied to `/.well-known/security.txt` at build time (RFC 9116). Renew `Expires` before 2027-11-30 |
-| `vercel.json` | Build settings and security headers (CSP, Permissions-Policy) |
+| `vercel.json` | Build settings and security headers (CSP, Permissions-Policy, HSTS with subdomains, CORS limited to the site) |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Icons |
+| `logo.svg` | Logo file used by the privacy and 404 pages (the home page keeps the logo inline) |
+| `og-image.png` | 1200x630 link preview image for LinkedIn, WhatsApp, X and others |
 | `robots.txt` | Allows indexing; points to `sitemap.xml` |
+| `llms.txt` | Plain summary of the company for AI answer engines (llmstxt.org). Keep it in step with the home page |
 | `sitemap.xml` | Page list for search engines. Update `lastmod` when a page changes |
 
 ## Ground rules
