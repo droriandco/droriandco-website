@@ -1,0 +1,14 @@
+# Drori&Co.
+
+> Management, logistics and strategic partnerships for [AUDIENCE] in [SECTOR 1] and [SECTOR 2]. Opening soon.
+
+Drori&Co. was founded by [FOUNDER NAME], [ONE-LINE CREDENTIAL]. The company has not opened yet. The website has one main page, where visitors can leave an email address to get one email when Drori&Co. opens.
+
+## Pages
+
+- [Home](https://www.droriandco.com/): what Drori&Co. does and the signup form for the launch email
+- [Privacy Notice](https://www.droriandco.com/privacy): what happens to an email address left on the site
+
+## Contact
+
+- Privacy questions: privacy@droriandco.com
